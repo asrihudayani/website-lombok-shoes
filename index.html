@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UMKM Sepatu - Karya Lokal</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <img src="img/logo.png" alt="lombok shoes" height="80px">
+
+    <div class="nav-search" role="search">
+      <input type="search" placeholder="Cari sepatu" id="searchInput" aria-label="Cari produk">
+      <button class="search-btn" aria-label="Cari"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#products">Produk</a>
+      <a href="#about">Tentang</a>
+      <a href="#testimonials">Testimoni</a>
+      <button class="btn btn-outline" id="loginBtn">Masuk</button>
+      <div class="cart-icon" id="cartBtn" aria-label="Keranjang" role="button" tabindex="0">
+        <i class="fa-solid fa-cart-shopping"></i><span class="cart-count" id="cartCount">0</span>
+      </div>
+    </nav>
+
+    <button id="navToggle" class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <h1>Sepatu Lokal, Kualitas Internasional</h1>
+      <p class="lead">Desain modern, bahan pilihan, dibuat penuh ketelitian oleh pengrajin lokal.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#products">Belanja Sekarang</a>
+        <a class="btn btn-ghost" href="#about">Pelajari Lebih</a>
+      </div>
+
+      <ul class="features">
+        <li><strong>Handmade</strong> - Kualitas rapi & tahan lama</li>
+        <li><strong>Custom</strong> - Pilihan warna & ukuran</li>
+        <li><strong>Dukungan Lokal</strong> - Bantu UMKM berkembang</li>
+      </ul>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-card">
+        <img src="./img/back.png" alt="Sepatu unggulan">
+        <div class="price-tag">Mulai dari <strong>Rp199.000</strong></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="products" class="products container">
+  <h2 class="section-title">Produk Terpopuler</h2>
+  <p class="section-sub">Pilihan terbaik untuk gaya sehari-hari</p>
+
+  <div class="product-grid" id="productGrid">
+    
+    <article class="product-card">
+      <img src="./img/sepatu klasik.png" alt="Sepatu Klasik">
+      <div class="product-info">
+        <h3>Sepatu Klasik</h3>
+        <p class="price">Rp. 249.000</p>
+        <p class="desc">Material premium, kuat dan nyaman.</p>
+        <div class="card-actions">
+          <button class="btn btn-outline detail-btn" data-name="Sepatu Klasik" data-price="249000">Detail</button>
+          <button class="btn btn-primary add-to-cart" data-name="Sepatu Klasik" data-price="249000">Beli</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <img src="./img/sepatu casual.png" alt="Sneakers Casual">
+      <div class="product-info">
+        <h3>Sepatu Casual</h3>
+        <p class="price">Rp. 299.000</p>
+        <p class="desc">Ringan dan breathable.</p>
+        <div class="card-actions">
+          <button class="btn btn-outline detail-btn" data-name="Sneakers Casual" data-price="299000">Detail</button>
+          <button class="btn btn-primary add-to-cart" data-name="Sneakers Casual" data-price="299000">Beli</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <img src="./img/sepatu slip on.png" alt="Slip-on Nyaman">
+      <div class="product-info">
+        <h3>Slip-on Nyaman</h3>
+        <p class="price">Rp. 199.000</p>
+        <p class="desc">Praktis dan cocok untuk aktivitas cepat.</p>
+        <div class="card-actions">
+          <button class="btn btn-outline detail-btn" data-name="Slip-on Nyaman" data-price="199000">Detail</button>
+          <button class="btn btn-primary add-to-cart" data-name="Slip-on Nyaman" data-price="199000">Beli</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <img src="./img/sepatu sport.png" alt="Slip-on Nyaman">
+      <div class="product-info">
+        <h3>Sport</h3>
+        <p class="price">Rp. 259.000</p>
+        <p class="desc">Ringan, fleksibel, dan didesain modern.</p>
+        <div class="card-actions">
+          <button class="btn btn-outline detail-btn" data-name="Slip-on Nyaman" data-price="199000">Detail</button>
+          <button class="btn btn-primary add-to-cart" data-name="Slip-on Nyaman" data-price="199000">Beli</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <img src="./img/sepatu boots.png" alt="Sneakers Casual">
+      <div class="product-info">
+        <h3>Sepatu Boots</h3>
+        <p class="price">Rp. 359.000</p>
+        <p class="desc">Tangguh dan bergaya, cocok untuk tampilan kasual.</p>
+        <div class="card-actions">
+          <button class="btn btn-outline detail-btn" data-name="Sneakers Casual" data-price="299000">Detail</button>
+          <button class="btn btn-primary add-to-cart" data-name="Sneakers Casual" data-price="299000">Beli</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <img src="./img/sepatu hiking.png" alt="Sepatu Klasik">
+      <div class="product-info">
+        <h3>Sepatu Hiking</h3>
+        <p class="price">Rp. 449.000</p>
+        <p class="desc">kuat, sol anti-selip, dan kenyamanan maksimal.</p>
+        <div class="card-actions">
+          <button class="btn btn-outline detail-btn" data-name="Sepatu Klasik" data-price="249000">Detail</button>
+          <button class="btn btn-primary add-to-cart" data-name="Sepatu Klasik" data-price="249000">Beli</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="about" class="about container">
+  <div class="about-grid">
+    <div>
+      <h2 class="section-title">Tentang Kami</h2>
+      <p>Kami memproduksi sepatu handmade dengan standar kualitas tinggi dan desain modern.</p>
+      <ul>
+        <li>Produksi berkelanjutan</li>
+        <li>Garansi 30 hari</li>
+        <li>Made in Indonesia</li>
+      </ul>
+    </div>
+
+    <div class="about-img">
+      <img src="./img/back1.png" alt="Workshop">
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testimonials container">
+  <h2 class="section-title">Apa Kata Pembeli</h2>
+
+  <div class="test-grid">
+    <blockquote class="testimonial">
+      <p>"Kualitas bagus banget!"</p>
+      <cite>- Rina, Jakarta</cite>
+    </blockquote>
+    <blockquote class="testimonial">
+      <p>"Nyaman dipakai kerja."</p>
+      <cite>- Budi, Bandung</cite>
+    </blockquote>
+    <blockquote class="testimonial">
+      <p>"Harga terjangkau, kualitas oke!"</p>
+      <cite>- Wulan, Mataram</cite>
+    </blockquote>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>Lombok Shoes</h3>
+      <p>Jalan Kreatif No.12 - Mataram</p>
+    </div>
+
+    <form id="contactForm" class="contact-form" aria-label="Kontak">
+      <label>Nama<input type="text" name="name" required></label>
+      <label>Kontak<input type="text" name="contact" required></label>
+      <label>Pesan<textarea name="message" rows="3" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Kirim</button>
+    </form>
+  </div>
+
+  <div class="copyright">
+    © <span id="year"></span> Lombok Shoes 🇮🇩
+  </div>
+</footer>
+
+<aside id="cartSidebar" class="cart-sidebar" aria-hidden="true">
+  <div class="cart-header">
+    <h3>Keranjang Anda</h3>
+    <button class="modal-close" id="closeCart" aria-label="Tutup keranjang">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartItems"></div>
+
+  <div class="cart-footer">
+    <div class="cart-summary">
+      <div>Subtotal</div>
+      <div id="cartSubtotal">Rp0</div>
+    </div>
+
+    <form id="checkoutForm" class="checkout-form">
+      <label>Nama <input name="name" required></label>
+      <label>Alamat <input name="address" required></label>
+      <label>Kontak <input name="phone" required></label>
+      <button class="btn btn-primary" type="submit">Checkout</button>
+    </form>
+  </div>
+</aside>
+
+<div id="overlay" class="overlay" aria-hidden="true"></div>
+
+<div id="authModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <button class="modal-close" id="closeAuth">✕</button>
+    <div class="auth-tabs">
+      <button class="tab active" data-tab="login">Masuk</button>
+      <button class="tab" data-tab="register">Daftar</button>
+    </div>
+
+    <div class="auth-body">
+      <!-- Login -->
+      <form id="loginForm" class="auth-form active" data-form="login">
+        <label>Email / WA <input name="identifier" required></label>
+        <label>Password <input name="password" type="password" required></label>
+        <button class="btn btn-primary" type="submit">Masuk</button>
+      </form>
+
+      <!-- Register -->
+      <form id="registerForm" class="auth-form" data-form="register">
+        <label>Nama <input name="name" required></label>
+        <label>Email / WA <input name="identifier" required></label>
+        <label>Password <input name="password" type="password" required></label>
+        <button class="btn btn-primary" type="submit">Daftar</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
